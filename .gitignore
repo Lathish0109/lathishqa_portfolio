@@ -1,0 +1,20 @@
+# Vercel project link (local only)
+.vercel
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+auth.json
+
+# Dependencies, logs, OS/editor files
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

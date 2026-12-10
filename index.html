@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lathish Kannan | QA Engineer</title>
+  <meta name="description" content="Lathish Kannan, QA Engineer with 2.6+ years of experience in web, mobile and AI application testing. Creator of QAPipeX and ErrorZero.">
+  <meta name="theme-color" content="#03060C">
+  <meta property="og:title" content="Lathish Kannan | QA Engineer">
+  <meta property="og:description" content="I test products from the user's perspective. Manual testing, Playwright, API, mobile and AI testing.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2303060C'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%2322D3EE' text-anchor='middle'%3ELK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Lathish Kannan, home">LK</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#learning">Learning</a></li>
+          <li><a class="btn btn-sm btn-primary nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1>Lathish <span class="grad">Kannan</span><br>QA Engineer<span class="accent">.</span></h1>
+          <p class="lead">
+            QA Engineer with 2.6+ years of experience ensuring reliability across web, mobile and
+            AI-powered applications. I also built my own QA tools &mdash; QAPipeX and ErrorZero.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#products">View Products</a>
+            <a class="btn btn-outline" href="assets/Lathish_Kannan_Resume.pdf" download="Lathish_Kannan_Resume.pdf">Download Resume</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual reveal">
+          <!-- Photo goes at assets/profile.png -->
+          <div class="orbit" id="orbit">
+            <span class="orbit-ring back" aria-hidden="true"></span>
+
+            <div class="orbit-photo">
+              <div class="orbit-photo-inner">
+                <img src="assets/profile.png" alt="Portrait of Lathish Kannan" width="1024" height="1024"
+                     onerror="this.closest('.orbit-photo').classList.add('no-photo'); this.remove();">
+                <div class="photo-fallback" aria-hidden="true">LK</div>
+              </div>
+            </div>
+
+            <span class="orbit-ring front" aria-hidden="true"></span>
+
+            <ul class="orbit-icons" aria-hidden="true">
+              <!-- Playwright -->
+              <li class="orbit-icon" data-tone="2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></li>
+              <!-- API -->
+              <li class="orbit-icon" data-tone="1"><svg viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0-2 2v5a2 2 0 0 1-2 2h-1"/></svg></li>
+              <!-- Mobile -->
+              <li class="orbit-icon" data-tone="2"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></li>
+              <!-- AI -->
+              <li class="orbit-icon" data-tone="1"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></li>
+              <!-- Bug tracking -->
+              <li class="orbit-icon" data-tone="2"><svg viewBox="0 0 24 24"><path d="m8 2 1.9 1.9M14.1 3.9 16 2M9 7.1v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6.5 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M21 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg></li>
+              <!-- GitHub Actions -->
+              <li class="orbit-icon" data-tone="1"><svg viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4M9 18c-4.51 2-5-2-7-2"/></svg></li>
+              <!-- Manual / regression testing -->
+              <li class="orbit-icon" data-tone="2"><svg viewBox="0 0 24 24"><path d="m3 17 2 2 4-4M3 7l2 2 4-4M13 6h8M13 12h8M13 18h8"/></svg></li>
+            </ul>
+          </div>
+
+          <figcaption class="skill-tags" aria-label="Core focus areas">
+            <ul id="focus-list">
+              <li>Manual Testing</li>
+              <li>Playwright</li>
+              <li>API Testing</li>
+              <li>Mobile Testing</li>
+              <li>AI Testing</li>
+            </ul>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ About</p>
+          <h2>I test products from the user's perspective.</h2>
+        </div>
+        <div class="reveal">
+          <h3 class="panel-title">Testing Focus</h3>
+          <div class="card-grid cols-2">
+            <article class="card focus-card">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+              <span>Web Apps</span>
+            </article>
+            <article class="card focus-card">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+              <span>Mobile / Responsive</span>
+            </article>
+            <article class="card focus-card">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+              <span>AI Systems</span>
+            </article>
+            <article class="card focus-card">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></svg>
+              <span>QA Tooling</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Tools</p>
+          <h2>Technical Arsenal</h2>
+        </div>
+        <div class="reveal stack">
+          <div class="card">
+            <h3 class="panel-title">Testing Capabilities</h3>
+            <ul class="chips">
+              <li>Manual Testing</li>
+              <li>Functional Testing</li>
+              <li>Integration Testing</li>
+              <li>Exploratory Testing</li>
+              <li>Regression Testing</li>
+              <li>Sanity Testing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="panel-title">Automation &amp; API</h3>
+            <ul class="chips">
+              <li>Playwright</li>
+              <li>Postman</li>
+              <li>Mobile API</li>
+              <li>CI/CD</li>
+              <li>GitHub Actions</li>
+              <li>AI-Assisted Testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Experience</p>
+          <h2>Career Timeline</h2>
+        </div>
+        <ol class="timeline reveal">
+          <li class="is-current">
+            <span class="dot" aria-hidden="true"></span>
+            <p class="meta">Present</p>
+            <h3>QA Engineer</h3>
+            <p class="org">iCore Software Technologies</p>
+            <p>Ensuring robust quality for cutting-edge software solutions. Specializing in manual and automated test strategies across complex web and AI systems.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"></span>
+            <p class="meta">Previous</p>
+            <h3>Fulfillment Lead</h3>
+            <p class="org">Aaryan Online Retail</p>
+            <p>Led fulfillment operations with a focus on process optimization, accuracy, and operational efficiency.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section" id="products">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Products</p>
+          <h2>Products I Built</h2>
+          <p class="muted">Tools I designed and built to solve problems I faced as a QA engineer &mdash; now available under UI Systems.</p>
+        </div>
+
+        <div class="stack">
+          <!-- QAPipeX -->
+          <article class="card product reveal">
+            <p class="badge"><span class="pulse" aria-hidden="true"></span>Live Product</p>
+            <h3>QAPipeX</h3>
+            <p>Takes a plain-language requirement all the way to an executed, evidence-backed test result. Every AI-written test is human-approved before it runs.</p>
+            <ol class="steps">
+              <li><span class="step-no">Step 01</span><strong>Describe</strong><span>Write the requirement in plain language.</span></li>
+              <li><span class="step-no">Step 02</span><strong>Review</strong><span>AI drafts the tests; you approve each one.</span></li>
+              <li><span class="step-no">Step 03</span><strong>Run</strong><span>Approved tests execute with Playwright.</span></li>
+              <li><span class="step-no">Step 04</span><strong>Diagnose</strong><span>Failures are analysed with screenshots and logs.</span></li>
+              <li><span class="step-no">Step 05</span><strong>Report</strong><span>Get an evidence-backed result you can share.</span></li>
+            </ol>
+            <ul class="chips chips-sm">
+              <li>Playwright</li><li>AI</li><li>Test Generation</li><li>Evidence Reports</li>
+            </ul>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary btn-sm" data-gallery="qapipex">View Screens</button>
+            </div>
+          </article>
+
+          <!-- ErrorZero -->
+          <article class="card product reveal">
+            <p class="badge"><span class="pulse" aria-hidden="true"></span>Live &middot; Deployed</p>
+            <h3>ErrorZero</h3>
+            <p>A bug-tracking and issue-management tool for QA and engineering teams, with role-based access, Cloud Playwright integration, and sampling tools for faster bug fixes.</p>
+            <ul class="feature-list">
+              <li>Dashboards with analytics by project, priority and date</li>
+              <li>Role-based access for admins, QA and developers</li>
+              <li>Structured bug lifecycle: raise, assign, track, close</li>
+              <li>Automation API keys so Playwright runs and CI jobs can file bugs directly</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>Bug Tracking</li><li>Role-Based Access</li><li>Playwright</li><li>Analytics</li>
+            </ul>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary btn-sm" data-gallery="errorzero">View Screens</button>
+            </div>
+          </article>
+
+          <p class="note reveal">QAPipeX and ErrorZero work together &mdash; failures found in QAPipeX can be logged straight into ErrorZero.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Projects</p>
+          <h2>Recent Work</h2>
+        </div>
+        <ol class="project-list">
+          <li class="card project reveal">
+            <span class="num">01</span>
+            <h3>AI Chatbot</h3>
+            <p>Comprehensive testing of an AI-driven conversational agent, validating RAG accuracy and fallback mechanisms.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">02</span>
+            <h3>E-commerce Platform</h3>
+            <p>End-to-end testing of shopping workflows, payment gateway integrations, and multi-tier responsiveness.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">03</span>
+            <h3>Learning Management System</h3>
+            <p>End-to-end testing of a web and mobile LMS covering lesson booking, subscriptions, assignments, quizzes and grading across user roles.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">04</span>
+            <h3>CRM System</h3>
+            <p>Essential API and UI testing ensuring data integrity across customer membership workflows.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">05</span>
+            <h3>Smart Door App</h3>
+            <p>Mobile app testing concentrating on IoT connectivity and real-time alerts.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">06</span>
+            <h3>Trucking Software</h3>
+            <p>Location accuracy validation, driver testing, and seamless data syncing for a logistics fleet.</p>
+          </li>
+          <li class="card project reveal">
+            <span class="num">07</span>
+            <h3>Podcast Streaming Platform</h3>
+            <p>Usability and performance testing covering large media streams and concurrent user loads.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ LEARNING ============ -->
+    <section class="section" id="learning">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Ongoing Growth</p>
+          <h2>Current Learning</h2>
+        </div>
+        <div class="stack reveal">
+          <article class="card">
+            <h3>Playwright Automation</h3>
+            <p>Deepening expertise in end-to-end testing frameworks for modern web applications.</p>
+          </article>
+          <article class="card">
+            <h3>AI Testing Methodologies</h3>
+            <p>Exploring advanced techniques for evaluating non-deterministic AI models and generative systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section cta" id="contact">
+      <div class="container reveal">
+        <p class="eyebrow">/ Get in Touch</p>
+        <h2 class="cta-title">Let's build better software.</h2>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=lathish0109@gmail.com&su=Hello%20Lathish" target="_blank" rel="noopener noreferrer">Get in Touch</a>
+          <a class="btn btn-outline" href="assets/Lathish_Kannan_Resume.pdf" download="Lathish_Kannan_Resume.pdf">Download Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Lathish Kannan. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ============ SCREENS GALLERY (pop-up) ============ -->
+  <dialog class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-bar">
+      <h3 id="gallery-title"></h3>
+      <span class="gallery-count" id="gallery-count" aria-live="polite"></span>
+      <button type="button" class="gallery-close" id="gallery-close" aria-label="Close gallery">&times;</button>
+    </div>
+    <div class="gallery-stage">
+      <button type="button" class="gallery-nav prev" id="gallery-prev" aria-label="Previous screen">&#8249;</button>
+      <figure class="gallery-fig">
+        <img id="gallery-img" alt="">
+        <div class="gallery-missing" id="gallery-missing" hidden>Screenshot coming soon</div>
+        <figcaption id="gallery-caption"></figcaption>
+      </figure>
+      <button type="button" class="gallery-nav next" id="gallery-next" aria-label="Next screen">&#8250;</button>
+    </div>
+    <ul class="gallery-thumbs" id="gallery-thumbs" aria-label="Screens"></ul>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
