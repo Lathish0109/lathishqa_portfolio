@@ -266,8 +266,6 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.1; text-transform: 
 .feature-list { margin-top: 16px; display: grid; gap: 8px; }
 .feature-list li { position: relative; padding-left: 18px; color: var(--color-text-muted); font-size: .9rem; }
 .feature-list li::before { content: ""; position: absolute; left: 0; top: .65em; width: 8px; height: 1px; background: var(--color-2); }
-.btn-soon { border-color: var(--color-border); border-style: dashed; color: var(--color-text-muted); background: transparent; cursor: default; }
-.btn-soon:hover { transform: none; }
 .note { text-align: center; color: var(--color-text-muted); font-size: .85rem; padding-top: 8px; }
 
 /* ---------- Projects ---------- */
